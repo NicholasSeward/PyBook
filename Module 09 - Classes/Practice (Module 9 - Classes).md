@@ -240,7 +240,7 @@ Design a payroll system using inheritance.
 
 - Create an `Employee` base class with attributes for name
 - Create a `SalariedEmployee` subclass that stores a salary and its `get_pay()` returns that salary
-- Create a `HourlyEmployee` subclass that stores hours worked and hourly rate; `get_pay()` returns hours * rate
+- Create an `HourlyEmployee` subclass that stores hours worked and hourly rate; `get_pay()` returns hours * rate
 - Create objects for both types and print their names and pay
 
 **Sample Output:**

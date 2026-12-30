@@ -390,7 +390,7 @@ cat_twice(line1, line2)
 ```
 
 The error message includes a **traceback**, which shows the function that was running when the error occurred, the function that called it, and so on.
-In this example, it shows that `cat_twice` called `print_twice`, and the error occurred in a `print_twice`.
+In this example, it shows that `cat_twice` called `print_twice`, and the error occurred in `print_twice`.
 
 The order of the functions in the traceback is the same as the order of the frames in the stack diagram.
 The function that was running is at the bottom.
@@ -480,7 +480,7 @@ The statements in a function or a `for` loop are indented by four spaces, by con
 But not everyone agrees with that convention.
 If you are curious about the history of this great debate, ask a virtual assistant to "tell me about spaces and tabs in Python".
 
-Virtual assistant are pretty good at writing small functions.
+Virtual assistants are pretty good at writing small functions.
 
 1. Ask your favorite VA to "Write a function called repeat that takes a string and an integer and prints the string the given number of times." 
 

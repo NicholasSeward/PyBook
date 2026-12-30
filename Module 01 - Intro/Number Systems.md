@@ -106,5 +106,5 @@ Group binary digits into chunks of 4 (from right to left), then convert each gro
 
 - **Binary/Decimal/Hex Converter (interactive)**: https://www.rapidtables.com/convert/number/index.html
 - **Practice Binary Numbers Game**: https://games.penjee.com/binary-numbers-game/
-- **Number System Practice Problems**: https://www.geeksforgeeks.org/number-system-and-base-conversions/
+- **Number System Conversions (worked examples)**: https://www.geeksforgeeks.org/number-system-and-base-conversions/
 - **Hexadecimal Bee Game**: https://www.wisc-online.com/arcade/games/computer-science/foundational-it-skills/2169/hexadecimal-bee-game

@@ -10,7 +10,7 @@ And I'll introduce more of the vocabulary we use to talk about programs, includi
 ## Variables
 
 A **variable** is a name that refers to a value.
-To create a variable, we can write a **assignment statement** like this.
+To create a variable, we can write an **assignment statement** like this.
 
 ```py
 n = 17
@@ -178,7 +178,7 @@ import math
 print(19 + n + round(math.pi) * 2)
 ```
 
-We have also seen a few kind of statements.
+We have also seen a few kinds of statements.
 A **statement** is a unit of code that has an effect, but no value.
 For example, an assignment statement creates a variable and gives it a value, but the statement itself has no value.
 
@@ -242,7 +242,7 @@ Notice that the `print` function puts a space between the values.
 
 ## Arguments
 
-When you call a function, the expression in parenthesis is called an **argument**.
+When you call a function, the expression in parentheses is called an **argument**.
 Normally I would explain why, but in this case the technical meaning of a term has almost nothing to do with the common meaning of the word, so I won't even try.
 
 Some of the functions we've seen so far take only one argument, like `int`.
@@ -438,7 +438,7 @@ An error that causes a program to do the wrong thing, but not to display an erro
 
 Again, I encourage you to use a virtual assistant to learn more about any of the topics in this chapter.
 
-If you are curious about any of keywords I listed, you could ask "Why is class a keyword?" or "Why can't variable names be keywords?"
+If you are curious about any of the keywords I listed, you could ask "Why is class a keyword?" or "Why can't variable names be keywords?"
 
 You might have noticed that `int`, `float`, and `str` are not Python keywords.
 They are variables that represent types, and they can be used as functions.
@@ -447,7 +447,7 @@ So it is *legal* to have a variable or function with one of those names, but it 
 Also ask, "What are the built-in functions in Python?"
 If you are curious about any of them, ask for more information.
 
-In this chapter we imported the `math` module and used some of the variable and functions it provides. Ask an assistant, "What variables and functions are in the math module?" and "Other than math, what modules are considered core Python?"
+In this chapter we imported the `math` module and used some of the variables and functions it provides. Ask an assistant, "What variables and functions are in the math module?" and "Other than math, what modules are considered core Python?"
 
 ### Exercise
 
@@ -477,7 +477,7 @@ What is the volume of a sphere with radius 5? Start with a variable named `radiu
 **Part 2.** A rule of trigonometry says that for any value of $x$, $(\cos x)^2 + (\sin x)^2 = 1$. Let's see if it's true for a specific value of $x$ like 42.
 
 Create a variable named `x` with this value.
-Then use `math.cos` and `math.sin` to compute the sine and cosine of $x$, and the sum of their squared.
+Then use `math.cos` and `math.sin` to compute the sine and cosine of $x$, and the sum of their squares.
 
 The result should be close to 1. It might not be exactly 1 because floating-point arithmetic is not exact---it is only approximately correct.
 

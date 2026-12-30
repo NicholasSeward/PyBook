@@ -141,7 +141,7 @@ An expression that calls a function is a **function call**.
 When you call a function, the parentheses are required.
 If you leave them out, you get an error message.
 
-The next example is intentional broken code. It does not run; it shows the error Python reports.
+The next example is intentionally broken code. It does not run; it shows the error Python reports.
 
 ```
 # This raises SyntaxError
@@ -190,7 +190,7 @@ Strings can also contain spaces, punctuation, and digits.
 print('Well, ')
 ```
 
-The `+` operator works with strings; it joins two strings into a single string, which is called **concatenation**
+The `+` operator works with strings; it joins two strings into a single string, which is called **concatenation**.
 
 ```py
 print('Well, ' + "it's a small " + 'world.')
@@ -333,7 +333,7 @@ For example, the notation that mathematicians use is a formal language that is p
 Similarly, programming languages are formal languages that have been designed to express computations.
 
 Although formal and natural languages have some features in
-common there are important differences:
+common, there are important differences:
 
 * Ambiguity: Natural languages are full of ambiguity, which people deal with by
     using contextual clues and other information. Formal languages are
@@ -383,7 +383,7 @@ An operator, `//`, that divides two numbers and rounds down to an integer.
 A combination of variables, values, and operators.
 
 **value:**
-An integer, floating-point number, or string -- or one of other kinds of values we will see later.
+An integer, floating-point number, or string -- or one of the other kinds of values we will see later.
 
 **function:**
 A named sequence of statements that performs some useful operation.
@@ -404,7 +404,7 @@ Joining two strings end-to-end.
 
 **type:**
 A category of values.
-The types we have seen so far are integers (type `int`), floating-point numbers (type ` float`), and strings (type `str`).
+The types we have seen so far are integers (type `int`), floating-point numbers (type `float`), and strings (type `str`).
 
 **operand:**
 One of the values on which an operator operates.

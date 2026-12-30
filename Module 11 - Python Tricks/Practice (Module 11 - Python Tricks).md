@@ -6,7 +6,7 @@ This assignment provides an opportunity to apply the concepts covered in this mo
 
 You will complete:
 
-- Any 3 of the 7 challenges below
+- Any 3 of the 7 problems below
 
 ---
 
@@ -34,7 +34,7 @@ Open the GitHub Classroom assignment using the link below.
 
 Complete:
 
-- Any 3 of the 7 challenges below
+- Any 3 of the 7 problems below
 - Follow PEP 8 coding conventions
 - Test your code with multiple inputs (programs must not crash on bad input)
 - Include the required AI Disclaimer
@@ -45,9 +45,9 @@ Complete:
 
 ## 📁 File Naming
 
-Each challenge should be saved as a separate Python file. Use **Challenge N → `programN.py`**.
+Each problem should be saved as a separate Python file. Use **Problem N → `programN.py`**.
 
-| Challenge | File Name |
+| Problem | File Name |
 |-----------|-----------|
 | Dedup + Fast Membership + Stable Output | `program1.py` |
 | Filter + Map Without Loops | `program2.py` |
@@ -113,7 +113,7 @@ Your program code starts here...
 
 ## 💻 Programming Problems
 
-#### Problem 1: Dedup + Fast Membership + Stable Output
+### Problem 1: Dedup + Fast Membership + Stable Output
 
 **Required tricks:** set, sorted (or sorting), membership testing with `in`
 
@@ -131,7 +131,7 @@ Write a program that:
 - Use a **set** for membership testing
 - Output the unique words in a deterministic order (sorted)
 
-#### Problem 2: Filter + Map Without Loops
+### Problem 2: Filter + Map Without Loops
 
 **Required tricks:** list comprehension, optional: f-strings
 
@@ -147,7 +147,7 @@ Write a program that:
 
 - Use **at least 3** list comprehensions (including the initial input step)
 
-#### Problem 3: Build an Index (Enumerate + Dict Comprehension)
+### Problem 3: Build an Index (Enumerate + Dict Comprehension)
 
 **Required tricks:** `enumerate`, dict comprehension
 
@@ -164,7 +164,7 @@ Write a program that:
 - Build the dictionary using a **dict comprehension** and **enumerate**
 - Handle unknown items with a friendly message (no crash)
 
-#### Problem 4: Pair Up Two Lists (Zip + Sorting with lambda)
+### Problem 4: Pair Up Two Lists (Zip + Sorting with lambda)
 
 **Required tricks:** `zip`, `sorted(..., key=lambda ...)`
 
@@ -182,7 +182,7 @@ Write a program that:
 - Combine using **zip**
 - Sort using **sorted** with a **lambda key**
 
-#### Problem 5: Password Rules Checker (any/all + Generator Expressions)
+### Problem 5: Password Rules Checker (any/all + Generator Expressions)
 
 **Required tricks:** `any`, `all`, generator expressions
 
@@ -200,7 +200,7 @@ Write a program that:
 - Use **any/all** with generator expressions (not manual loops) to check the rules
 - Print a short reason when it fails (example: "Missing digit")
 
-#### Problem 6: Frequency Report (Counter + f-string formatting)
+### Problem 6: Frequency Report (Counter + f-string formatting)
 
 **Required tricks:** `collections.Counter`, f-strings with format specs
 
@@ -222,7 +222,7 @@ Write a program that:
 - Use `Counter(...)`
 - Use an f-string format spec to line up output (example: fixed width for the word column)
 
-#### Problem 7: Grouping Tool (defaultdict + Slicing, with user input)
+### Problem 7: Grouping Tool (defaultdict + Slicing, with user input)
 
 **Required tricks:** `collections.defaultdict(list)`, slicing
 
@@ -262,9 +262,9 @@ snacks (5): chips, cookies, popcorn, ...
 
 ## ✅ Submission Checklist
 
-- ☐ Completed 3 of 7 challenges
-- ☐ Used the required Python tricks for each chosen challenge
-- ☐ Correct file names (`programN.py` matching challenge numbers)
+- ☐ Completed 3 of 7 problems
+- ☐ Used the required Python tricks for each chosen problem
+- ☐ Correct file names (`programN.py` matching problem numbers)
 - ☐ AI Disclaimer included
 - ☐ Code follows PEP 8 conventions
 - ☐ Code tested with multiple inputs

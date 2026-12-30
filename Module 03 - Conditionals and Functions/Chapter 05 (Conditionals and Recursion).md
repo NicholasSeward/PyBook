@@ -167,7 +167,7 @@ print(x <= y)
 ## Logical operators
 
 To combine boolean values into expressions, we can use **logical operators**.
-The most common are `and`, ` or`, and `not`.
+The most common are `and`, `or`, and `not`.
 The meaning of these operators is similar to their meaning in English.
 For example, the value of the following expression is `True` only if `x` is greater than `0` *and* less than `10`.
 
@@ -695,7 +695,7 @@ Paste the solution it provides back here and test it.
 ### Exercise
 
 The `time` module provides a function, also called `time`, that returns
-returns the number of seconds since the "Unix epoch", which is January 1, 1970, 00:00:00 UTC (Coordinated Universal Time).
+the number of seconds since the "Unix epoch", which is January 1, 1970, 00:00:00 UTC (Coordinated Universal Time).
 
 ```py
 from time import time

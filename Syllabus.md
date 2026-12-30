@@ -203,7 +203,7 @@ For more information on academic offenses, see your institution’s academic int
 
 Use of AI in this course is encouraged and permitted under the following constraints:
 
-1. Use of the AI on any work product submitted is acknowledged.
+1. Use of AI on any submitted work is acknowledged.
 2. The work submitted can be reasonably and ethically claimed as your own.
 3. You are fully responsible for all the content of work submitted.
 

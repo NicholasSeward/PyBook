@@ -111,7 +111,7 @@ Your program code starts here...
 
 ## 💻 Programming Problems
 
-#### Problem 1: Circle Calculator
+### Problem 1: Circle Calculator
 
 Create a program that calculates the area and circumference of a circle given its radius.
 
@@ -131,7 +131,7 @@ Area: 78.54 square units
 Circumference: 31.42 units
 ```
 
-#### Problem 2: Temperature Converter
+### Problem 2: Temperature Converter
 
 Create a program that converts Celsius to Fahrenheit and Kelvin.
 
@@ -149,7 +149,7 @@ Enter temperature in Celsius: 25
 25.0°C = 77.0°F = 298.2K
 ```
 
-#### Problem 3: Simple Calculator
+### Problem 3: Simple Calculator
 
 Create a program that performs all four basic arithmetic operations.
 
@@ -174,7 +174,7 @@ CALCULATION RESULTS
 ==========================================
 ```
 
-#### Problem 4: Shopping Cart
+### Problem 4: Shopping Cart
 
 Create a program that calculates the total cost of items.
 
@@ -203,7 +203,7 @@ Total: $8.14
 ==========================================
 ```
 
-#### Problem 5: String Analysis Tool
+### Problem 5: String Analysis Tool
 
 Create a program that analyzes text input using the `len()` function.
 

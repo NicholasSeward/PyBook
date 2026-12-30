@@ -65,7 +65,7 @@ print(f"{name} - {score:.2f}/10")  # f-strings and format specifiers
 std::cout << "Hello\n";
 std::string name = "Ada";
 double score = 9.4567;
-std::cout << name << " - " << score << "/10\n";  // format with iomanip
+std::cout << name << " - " << std::fixed << std::setprecision(2) << score << "/10\n";  // format with iomanip
 // newline: "\n" or std::endl (which also flushes)
 ```
 

@@ -311,7 +311,7 @@ reader = open('pg345.txt')
 writer = open('pg345_cleaned.txt', 'w')
 ```
 
-`open` takes an optional parameters that specifies the "mode" -- in this example, `'w'` indicates that we're opening the file for writing.
+`open` takes an optional parameter that specifies the "mode" -- in this example, `'w'` indicates that we're opening the file for writing.
 If the file doesn't exist, it will be created; if it already exists, the contents will be replaced.
 
 As a first step, we'll loop through the file until we find the first special line.
@@ -445,7 +445,7 @@ print(total)
 ## Regular expressions
 
 If we know exactly what sequence of characters we're looking for, we can use the `in` operator to find it and the `replace` method to replace it.
-But there is another tool, called a **regular expression** that can also perform these operations -- and a lot more.
+But there is another tool, called a **regular expression**, that can also perform these operations -- and a lot more.
 
 To demonstrate, I'll start with a simple example and we'll work our way up.
 Suppose, again, that we want to find all lines that contain a particular word.
@@ -971,7 +971,7 @@ for line in open('words.txt'):
 
 ### Exercise
 
-Continuing the previous exercise, suppose you guess the work `TOTEM` and learn that the `E` is *still* not in the right place, but the `M` is. How many words are left?
+Continuing the previous exercise, suppose you guess the word `TOTEM` and learn that the `E` is *still* not in the right place, but the `M` is. How many words are left?
 
 ```py
 # Solution goes here
@@ -988,7 +988,7 @@ Nevertheless, in the introduction of an English translation of the book, the wri
 
 In particular, he says it is "shameless in its repetition of the same adjective," and mentions in particular the number of times "its characters either shudder or turn pale."
 
-To see whether his objection is valid, let's count the number number of lines that contain the word `pale` in any form, including `pale`, `pales`, `paled`, and `paleness`, as well as the related word `pallor`. 
+To see whether his objection is valid, let's count the number of lines that contain the word `pale` in any form, including `pale`, `pales`, `paled`, and `paleness`, as well as the related word `pallor`. 
 Use a single regular expression that matches any of these words.
 As an additional challenge, make sure that it doesn't match any other words, like `impale` -- you might want to ask a virtual assistant for help.
 

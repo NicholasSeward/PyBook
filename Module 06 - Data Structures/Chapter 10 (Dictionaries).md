@@ -580,7 +580,7 @@ def right_arrow(ax, bbox1, bbox2):
 ```
 
 A call graph shows a set of function frames, with lines connecting each frame to the frames of the functions it calls.
-At the top of the graph, `fibonacci` with `n=4` calls `fibonacci` with ` n=3` and `n=2`.
+At the top of the graph, `fibonacci` with `n=4` calls `fibonacci` with `n=3` and `n=2`.
 In turn, `fibonacci` with `n=3` calls `fibonacci` with `n=2` and `n=1`. And so on.
 
 Count how many times `fibonacci(0)` and `fibonacci(1)` are called. 
@@ -602,7 +602,7 @@ def fibonacci_memo(n):
     return res
 ```
 
-`known` is a dictionary that keeps track of the Fibonacci numbers we already know
+`known` is a dictionary that keeps track of the Fibonacci numbers we already know.
 It starts with two items: `0` maps to `0` and `1` maps to `1`.
 
 Whenever `fibonacci_memo` is called, it checks `known`.
@@ -621,7 +621,7 @@ In the notebook for this chapter, you'll see where these measurements come from.
 
 As you work with bigger datasets it can become unwieldy to debug by printing and checking the output by hand. Here are some suggestions for debugging large datasets:
 
-1.  Scale down the input: If possible, reduce the size of the dataset. For example if the
+1.  Scale down the input: If possible, reduce the size of the dataset. For example, if the
     program reads a text file, start with just the first 10 lines, or
     with the smallest example you can find. You can either edit the
     files themselves, or (better) modify the program so it reads only

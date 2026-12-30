@@ -12,7 +12,7 @@ In this class, all assignments will be submitted through GitHub. This is standar
 
 - GitHub is a website that hosts Git repositories in the cloud.
 - It lets you store, share, and collaborate on projects.
-- For this class, your GitHub repository is the official record of your work—if it's not pushed to GitHub, it's not submitted.
+- For this class, your GitHub repository is the official record of your work. If it's not pushed to GitHub, it's not submitted.
 
 ## Ways to Use GitHub
 
@@ -37,7 +37,7 @@ There are multiple ways to interact with Git and GitHub:
 - Good option if you're working locally and don't want to use the command line.
 
 ### GitHub Codespaces
-- Runs a full coding environment in the cloud—accessible in your browser.
+- Runs a full coding environment in the cloud, accessible in your browser.
 - You don't need to install anything on your computer.
 - Great for keeping things consistent across different machines (no risk of "forgetting to push" on your laptop and being stuck in the lab).
 - Codespaces uses VS Code as the editor, so it looks and feels like a modern IDE.

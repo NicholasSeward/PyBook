@@ -34,8 +34,6 @@ After watching the walkthrough, open the GitHub Classroom assignment using the l
 
 [INSERT ASSIGNMENT LINK]
 
-Starter template (Codespaces / Python): `programming-1`
-
 > WARNING: Submit the **repository** URL in the LMS (Blackboard), not a Codespaces / `github.dev` link (those are private to you).
 
 ---

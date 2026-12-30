@@ -259,7 +259,7 @@ print(queen == six)
 ```
 
 If we use the `!=` operator, Python invokes a special method called `__ne__`, if it exists.
-Otherwise it invokes`__eq__` and inverts the result -- so if `__eq__` returns `True`, the result of the `!=` operator is `False`.
+Otherwise it invokes `__eq__` and inverts the result -- so if `__eq__` returns `True`, the result of the `!=` operator is `False`.
 
 ```py
 class Card:
@@ -402,7 +402,7 @@ And that means, as we'll see soon, that they can be sorted.
 
 Now that we have objects that represent cards, let's define objects that represent decks.
 The following is a class definition for `Deck` with
-an `__init__` method takes a list of `Card` objects as a parameter and assigns it to an attribute called `cards`.
+an `__init__` method that takes a list of `Card` objects as a parameter and assigns it to an attribute called `cards`.
 
 ```py
 class Deck:
@@ -1097,7 +1097,7 @@ print(trick.find_winner())
 
 ### Exercise
 
-The next few exercises ask to you write functions that classify poker hands.
+The next few exercises ask you to write functions that classify poker hands.
 If you are not familiar with poker, I'll explain what you need to know.
 We'll use the following class to represent poker hands.
 
@@ -2169,7 +2169,7 @@ class Kangaroo:
         self.contents = contents
 
     def __str__(self):
-        """Return a string representaion of this Kangaroo.
+        """Return a string representation of this Kangaroo.
         """
         t = [ self.name + ' has pouch contents:' ]
         for obj in self.contents:
@@ -2208,7 +2208,7 @@ class Kangaroo:
         self.contents = contents
 
     def __str__(self):
-        """Return a string representaion of this Kangaroo.
+        """Return a string representation of this Kangaroo.
         """
         t = [ self.name + ' has pouch contents:' ]
         for obj in self.contents:
@@ -2243,7 +2243,7 @@ class Kangaroo:
         self.contents = contents
 
     def __str__(self):
-        """Return a string representaion of this Kangaroo.
+        """Return a string representation of this Kangaroo.
         """
         t = [self.name + ' has pouch contents:']
         for obj in self.contents:
@@ -2282,7 +2282,7 @@ class Kangaroo:
         self.contents = contents
 
     def __str__(self):
-        """Return a string representaion of this Kangaroo.
+        """Return a string representation of this Kangaroo.
         """
         t = [ self.name + ' has pouch contents:' ]
         for obj in self.contents:
@@ -2319,7 +2319,7 @@ class Kangaroo:
         self.contents = contents
 
     def __str__(self):
-        """Return a string representaion of this Kangaroo.
+        """Return a string representation of this Kangaroo.
         """
         t = [ self.name + ' has pouch contents:' ]
         for obj in self.contents:

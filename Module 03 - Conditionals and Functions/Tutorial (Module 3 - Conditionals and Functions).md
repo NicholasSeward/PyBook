@@ -20,13 +20,13 @@ message = greet("Alice")
 print(message)  # Output: Hello, Alice!
 ```
 
-**Question 1:** Multiple Choice: What prints if you did `message = greet`?
+**Question 1:** Multiple Choice: What prints if you use `message = greet`?
 - A) `Hello, Alice!`
 - B) `<function greet at 0x...>`
 - C) `None`
 - D) Error
 
-**Question 2:** Multiple Choice: What prints if you did `message = greet()`?
+**Question 2:** Multiple Choice: What prints if you use `message = greet()`?
 - A) `Hello, Alice!`
 - B) `<function greet at 0x...>`
 - C) `None`
@@ -59,7 +59,7 @@ print(x == 5 or y == 5)  # True
 print(not (x > 10))      # True
 ```
 
-**Question 4:** Multiple Choice: Convert `not(x > 10)` to an equivalent inequality?
+**Question 4:** Multiple Choice: Which inequality is equivalent to `not(x > 10)`?
 - A) `x <= 10`
 - B) `x < 10`
 - C) `x >= 10`

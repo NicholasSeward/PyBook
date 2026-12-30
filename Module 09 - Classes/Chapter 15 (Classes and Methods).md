@@ -638,7 +638,7 @@ A method that must be invoked with an object as receiver.
 A method that changes the way operators and some functions work with an object.
 
 **operator overloading:**
-The process of using special methods to change the way operators with with user-defined types.
+The process of using special methods to change the way operators work with user-defined types.
 
 **invariant:**
  A condition that should always be true during the execution of a program.
@@ -684,11 +684,11 @@ Now let's practice rewriting those functions as methods.
 
 2. Write an `__init__` method that takes `year`, `month`, and `day` as parameters and assigns the parameters to attributes. Create an object that represents June 22, 1933.
 
-3. Write `__str__` method that uses an f-string to format the attributes and returns the result. If you test it with the `Date` you created, the result should be `1933-06-22`.
+3. Write a `__str__` method that uses an f-string to format the attributes and returns the result. If you test it with the `Date` you created, the result should be `1933-06-22`.
 
 4. Write a method called `is_after` that takes two `Date` objects and returns `True` if the first comes after the second. Create a second object that represents September 17, 1933, and check whether it comes after the first object.
 
-Hint: You might find it useful write a method called `to_tuple` that returns a tuple that contains the attributes of a `Date` object in year-month-day order.
+Hint: You might find it useful to write a method called `to_tuple` that returns a tuple that contains the attributes of a `Date` object in year-month-day order.
 
 ```py
 # Solution goes here

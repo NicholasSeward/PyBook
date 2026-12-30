@@ -3,7 +3,7 @@
 ## Overview
 PEP 8 is Python's official style guide that defines coding conventions for readable, maintainable code.
 
-**Official PEP 8 Documentation**: [https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
+**Official PEP 8 Documentation**: [https://peps.python.org/pep-0008/](https://peps.python.org/pep-0008/)
 
 ## Why Follow PEP 8?
 
@@ -177,7 +177,7 @@ import os
 
 ## Tools to Help
 
-### Linters
+### Linters and Formatters
 - **Flake8**: Popular PEP 8 checker
 - **Pylint**: More comprehensive code analysis
 - **Black**: Auto-formatter (opinionated but PEP 8 compliant)

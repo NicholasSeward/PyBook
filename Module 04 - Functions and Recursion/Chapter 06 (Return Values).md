@@ -175,7 +175,7 @@ print(result)
 
 The return value from `repeat` is `None`.
 
-Now here's a function similar to `repeat` except that has a return value.
+Now here's a function similar to `repeat` except that it has a return value.
 
 ```py
 def repeat_string(word, n):
@@ -526,7 +526,7 @@ n! &= n~(n-1)!
 This definition says that the factorial of $0$ is $1$, and the factorial of any other value, $n$, is $n$ multiplied by the factorial of $n-1$.
 
 If you can write a recursive definition of something, you can write a Python program to evaluate it. 
-Following an incremental development process, we'll start with a function that take `n` as a parameter and always returns `0`.
+Following an incremental development process, we'll start with a function that takes `n` as a parameter and always returns `0`.
 
 ```py
 def factorial(n):
@@ -693,7 +693,7 @@ print(factorial('crunchy frog'))
 ```
 
 Then it checks whether `n` is negative.
-If so, it displays an error message and returns `None.`
+If so, it displays an error message and returns `None`.
 
 ```py
 def factorial(n):
@@ -728,7 +728,7 @@ To rule out the first possibility, you can add a `print` statement at the beginn
 Or you can write code that checks the preconditions explicitly.
 
 If the parameters look good, you can add a `print` statement before each `return` statement and display the return value.
-If possible, call the function with arguments that make it easy check the result. 
+If possible, call the function with arguments that make it easy to check the result. 
 
 If the function seems to be working, look at the function call to make sure the return value is being used correctly -- or used at all!
 
@@ -791,7 +791,7 @@ A program development plan intended to avoid debugging by adding and testing onl
 A language, or subset of a language, is Turing complete if it can perform any computation that can be described by an algorithm.
 
 **input validation:**
-Checking the parameters of a function to make sure they have the correct types and values
+Checking the parameters of a function to make sure they have the correct types and values.
 
 ## Exercises
 
@@ -890,7 +890,7 @@ When you are done, the function should only return a value -- it should not disp
 ### Exercise
 
 Write a boolean function, `is_between(x, y, z)`, that returns `True` if $x < y < z$ or if 
-$z < y < x$, and`False` otherwise.
+$z < y < x$, and `False` otherwise.
 
 ```py
 # Solution goes here

@@ -4,8 +4,6 @@
 
 **Goal:** Accept the assignment, open it in Codespaces, write `hello_world.py`, commit/push, and submit your **repo** link in the LMS.
 
-Starter template (Codespaces / Python): `programming-1`
-
 ---
 
 ## 1) Accept the Assignment
@@ -60,22 +58,22 @@ In the Source Control panel:
 
 Choose one of these (or write your own). Put it as comments near the top of your program:
 
-**Option A — No AI**
+**Option A: No AI**
 
 ```py
 # AI Usage: None. I wrote this code myself.
 ```
 
-**Option B — Some AI (reviewed + controlled)**
+**Option B: Some AI (reviewed + controlled)**
 
 ```py
 # AI Usage: Some. I used AI for help, but I reviewed everything and made sure the final code does exactly what I intended.
 ```
 
-**Option C — A lot of AI (joke — don’t do this)**
+**Option C: A lot of AI (joke, don’t do this)**
 
 ```py
-# AI Usage: A lot. I have no idea how this works. (Joking — don’t do this.)
+# AI Usage: A lot. I have no idea how this works. (Joking, don’t do this.)
 ```
 
 ---

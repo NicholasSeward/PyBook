@@ -694,7 +694,7 @@ d = value_counts('parrot')
 print(d)
 ```
 
-If we invert this dictionary, the result should be `{1: ['p', 'a', 'o', 't'], 2: ['r']}`, which indicates that the letters that appear once are `'p'`, `'a'`, `'o'`, and `'t'`, and the letter than appears twice is `'r'`.
+If we invert this dictionary, the result should be `{1: ['p', 'a', 'o', 't'], 2: ['r']}`, which indicates that the letters that appear once are `'p'`, `'a'`, `'o'`, and `'t'`, and the letter that appears twice is `'r'`.
 
 The following function takes a dictionary and returns its inverse as a new dictionary.
 
@@ -822,10 +822,10 @@ Collect multiple arguments into a tuple.
 Treat a tuple (or other sequence) as multiple arguments.
 
 **zip object:**
-The result of calling the built-in function `zip`, can be used to loop through a sequence of tuples.
+The result of calling the built-in function `zip`, which can be used to loop through a sequence of tuples.
 
 **enumerate object:**
-The result of calling the built-in function `enumerate`, can be used to loop through a sequence of tuples.
+The result of calling the built-in function `enumerate`, which can be used to loop through a sequence of tuples.
 
 **sort key:**
 A value, or function that computes a value, used to sort the elements of a collection.
@@ -845,7 +845,7 @@ A collection of values, organized to perform certain operations efficiently.
 The exercises in this chapter might be more difficult than exercises in previous chapters, so I encourage you to get help from a virtual assistant.
 When you pose more difficult questions, you might find that the answers are not correct on the first attempt, so this is a chance to practice crafting good prompts and following up with good refinements.
 
-One strategy you might consider is to break a big problems into pieces that can be solved with simple functions.
+One strategy you might consider is to break a big problem into pieces that can be solved with simple functions.
 Ask the virtual assistant to write the functions and test them.
 Then, once they are working, ask for a solution to the original problem.
 

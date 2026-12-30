@@ -176,7 +176,7 @@ def has_duplicates(t):
     return len(d) < len(t)
 ```
 
-This version adds the element of `t` as keys in a dictionary, and then checks whether there are fewer keys than elements.
+This version adds the elements of `t` as keys in a dictionary, and then checks whether there are fewer keys than elements.
 Using sets, we can write the same function like this.
 
 ```py
@@ -366,7 +366,7 @@ You'll have a chance to explore other `Counter` operations in the exercises at t
 The `collections` module also provides `defaultdict`, which is like a dictionary except that if you access a key that doesn't exist, it generates a new value automatically.
 
 When you create a `defaultdict`, you provide a function that's used to create new values.
-A function that create objects is sometimes called a **factory**.
+A function that creates objects is sometimes called a **factory**.
 The built-in functions that create lists, sets, and other types can be used as factories.
 
 For example, here's a `defaultdict` that creates a new `list` when needed.
@@ -519,7 +519,7 @@ def factorial(n):
 ```
 
 Another use of conditional expressions is handling optional arguments.
-For example, here is class definition with an `__init__` method that uses a conditional statement to check a parameter with a default value.
+For example, here is a class definition with an `__init__` method that uses a conditional statement to check a parameter with a default value.
 
 ```py
 class Kangaroo:
@@ -647,7 +647,7 @@ for word in word_list:
 print(palindromes[:10])
 ```
 
-Here's how we can do the same thing with an list comprehension.
+Here's how we can do the same thing with a list comprehension.
 
 ```py
 from pathlib import Path
@@ -962,7 +962,7 @@ print(pack_and_print(a=1, b=2))
 
 In previous chapters, we used `doctest` to test functions.
 For example, here's a function called `add` that takes two numbers and returns their sum.
-In includes a doctest that checks whether `2 + 2` is `4`.
+It includes a doctest that checks whether `2 + 2` is `4`.
 
 ```py
 def add(a, b):
@@ -1520,7 +1520,7 @@ def fibonacci(n):
     return fibonacci(n-1) + fibonacci(n-2)
 ```
 
-Write a version of this function with a single return statement that use two conditional expressions, one nested inside the other.
+Write a version of this function with a single return statement that uses two conditional expressions, one nested inside the other.
 
 ```py
 # Solution goes here
