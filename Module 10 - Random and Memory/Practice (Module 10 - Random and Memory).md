@@ -133,7 +133,7 @@ Simulate a deck of cards and shuffle it using the random module.
 
 - Create a standard 52-card deck (13 ranks × 4 suits)
 - Use `random.shuffle()` to shuffle the deck
-- Deal 5 cards to 2 players
+- Deal 5 cards to each of 2 players
 - Display each player's hand
 - Use `random.seed()` to make the shuffle reproducible
 

@@ -63,6 +63,15 @@ with open('data.pkl', 'wb') as file:
     pickle.dump(data, file)
 ```
 
+### Append Binary (`'ab'`)
+```python
+# Append binary data to existing file
+with open('data.bin', 'ab') as file:
+    file.write(b'\x05\x06\x07\x08')
+
+# Creates file if it doesn't exist
+```
+
 ## Combined Modes (Rarely Used)
 
 ### Read and Write (`'r+'`)
@@ -89,15 +98,6 @@ with open('newfile.txt', 'w+') as file:
     file.seek(0)
     content = file.read()
     print(f"What we wrote: {content}")
-```
-
-## Append Binary (`'ab'`)
-```python
-# Append binary data to existing file
-with open('data.bin', 'ab') as file:
-    file.write(b'\x05\x06\x07\x08')
-
-# Creates file if it doesn't exist
 ```
 
 ## Common Use Cases

@@ -3,7 +3,7 @@
 # Iteration and Search
 
 In 1939 Ernest Vincent Wright published a 50,000 word novel called *Gadsby* that does not contain the letter "e". Since "e" is the most common letter in English, writing even a few words without using it is difficult.
-To get a sense of how difficult, in this chapter we'll compute the fraction of English words have at least one "e".
+To get a sense of how difficult, in this chapter we'll compute the fraction of English words that have at least one "e".
 
 For that, we'll use `for` statements to loop through the letters in a string and the words in a file, and we'll update variables in a loop to count the number of words that contain an "e".
 We'll use the `in` operator to check whether a letter appears in a word, and you'll learn a programming pattern called a "linear search".
@@ -48,7 +48,7 @@ def has_e():
             print('This word has an "e"')
 ```
 
-And let's make it a pure function that return `True` if the word contains an "e" and `False` otherwise.
+And let's make it a pure function that returns `True` if the word contains an "e" and `False` otherwise.
 
 ```py
 def has_e():
@@ -91,7 +91,7 @@ print(has_e('Emma'))
 ## Reading the word list
 
 To see how many words contain an "e", we'll need a word list.
-The one we'll use is a list of about 114,000 official crosswords; that is, words that are considered valid in crossword puzzles and other word games.
+The one we'll use is a list of about 114,000 official crossword words; that is, words that are considered valid in crossword puzzles and other word games.
 
 The examples below use a small sample word list so they run without a separate download.
 
@@ -178,7 +178,7 @@ x = 7
 print(x)
 ```
 
-The following figure shows what these assignments looks like in a state diagram.
+The following figure shows what these assignments look like in a state diagram.
 
 The dotted arrow indicates that `x` no longer refers to `5`.
 The solid arrow indicates that it now refers to `7`.
@@ -565,7 +565,7 @@ An object that represents an open file and keeps track of which parts of the fil
  A function that is associated with an object and called using the dot operator.
 
 **update:**
-An assignment statement that give a new value to a variable that already exists, rather than creating a new variables.
+An assignment statement that gives a new value to a variable that already exists, rather than creating a new variable.
 
 **initialize:**
 Create a new variable and give it a value.
@@ -914,7 +914,7 @@ I found a set of letters that spells words with a total score of 5820. Can you b
 You might have noticed that the functions you wrote in the previous exercises had a lot in common.
 In fact, they are so similar you can often use one function to write another.
 
-For example, if a word uses none of a set forbidden letters, that means it doesn't use any. So we can write a version of `uses_none` like this.
+For example, if a word uses none of a set of forbidden letters, that means it doesn't use any. So we can write a version of `uses_none` like this.
 
 ```py
 def uses_any(word, letters):

@@ -225,7 +225,7 @@ print(formatted_count)
 
 **Question 17:** What do you get for pi if you change `.2f` to the `.3f` format specifier?
 
-**Question 18:** What should `f"Count: {count:05d}"` be changed to to get `007`?
+**Question 18:** What should you change `f"Count: {count:05d}"` to so that it shows `007`?
 
 **Question 19:** Does `f"Count: {count:05d}"` work if you change it to `f"Count: {count}"`?
 

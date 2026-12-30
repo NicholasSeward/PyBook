@@ -478,7 +478,7 @@ def circle(radius):
     polygon(n, length)
 ```
 
-`circle` takes the radius of the the circle as a parameter.
+`circle` takes the radius of the circle as a parameter.
 It computes `circumference`, which is the circumference of a circle with the given radius.
 `n` is the number of sides, so `circumference / n` is the length of each side.
 

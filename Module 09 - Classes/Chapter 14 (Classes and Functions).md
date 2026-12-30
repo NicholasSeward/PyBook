@@ -121,7 +121,7 @@ lunch = Time()
 print(f'{lunch.hour}:{lunch.minute:02d}:{lunch.second:02d}')
 ```
 
-We'll use this f-string to write a function that displays the value of a `Time`object.
+We'll use this f-string to write a function that displays the value of a `Time` object.
 You can pass an object as an argument in the usual way.
 For example, the following function takes a `Time` object as an argument.
 
@@ -562,7 +562,7 @@ print(print_time(end))
 ```
 
 But this function is still not correct, because the arguments might be bigger than `60`.
-For example, suppose we are given the run time as `92` minutes, rather than `1` hours and `32` minutes.
+For example, suppose we are given the run time as `92` minutes, rather than `1` hour and `32` minutes.
 We might call `add_time` like this.
 
 ```py
@@ -788,7 +788,7 @@ print(print_time(end))
 
 This section demonstrates a program development plan I call **prototype and patch**.
 We started with a simple prototype that worked correctly for the first example.
-Then we tested it with more difficult examples -- when we found an error, we modified the program to fix it, like putting a patch on tire with a puncture.
+Then we tested it with more difficult examples -- when we found an error, we modified the program to fix it, like putting a patch on a tire with a puncture.
 
 This approach can be effective, especially if you don't yet have a deep understanding of the problem.
 But incremental corrections can generate code that is unnecessarily complicated -- since it deals with many special cases -- and unreliable -- since it is hard to know if you have
@@ -1196,7 +1196,7 @@ A way of programming that uses pure functions whenever possible.
 A way of developing programs by starting with a rough draft and gradually adding features and fixing bugs.
 
 **design-first development:**
-A way of developing programs with more careful planning that prototype and patch.
+A way of developing programs with more careful planning than prototype and patch.
 
 ## Exercises
 
@@ -1341,7 +1341,7 @@ class Date:
     """Represents a year, month, and day"""
 ```
 
-1. Write a function called `make_date` that takes `year`, `month`, and `day` as parameters, makes a `Date` object, assigns the parameters to attributes, and returns the result the new object. Create an object that represents June 22, 1933.
+1. Write a function called `make_date` that takes `year`, `month`, and `day` as parameters, makes a `Date` object, assigns the parameters to attributes, and returns the new object. Create an object that represents June 22, 1933.
 
 2. Write a function called `print_date` that takes a `Date` object, uses an f-string to format the attributes, and prints the result. If you test it with the `Date` you created, the result should be `1933-06-22`.
 

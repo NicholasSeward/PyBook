@@ -1317,7 +1317,7 @@ The ability of a method or operator to work with multiple types of objects.
 ### Ask a virtual assistant
 
 For all of the following exercises, consider asking a virtual assistant for help.
-If you do, you'll want include as part of the prompt the class definitions for `Point`, `Line`, and `Rectangle` -- otherwise the VA will make a guess about their attributes and functions, and the code it generates won't work.
+If you do, you'll want to include as part of the prompt the class definitions for `Point`, `Line`, and `Rectangle` -- otherwise the VA will make a guess about their attributes and functions, and the code it generates won't work.
 
 ### Exercise
 
@@ -1707,7 +1707,7 @@ for shape in [line1, line2, line3]:
 
 ### Exercise
 
-Write a `Rectangle` method called `midpoint` that find the point in the center of a rectangle and returns the result as a `Point` object.
+Write a `Rectangle` method called `midpoint` that finds the point in the center of a rectangle and returns the result as a `Point` object.
 
 You can use the following outline to get started.
 
@@ -2027,7 +2027,7 @@ for line in lines:
 ### Exercise
 
 Write a definition for a class named `Circle` with attributes `center` and `radius`, where `center` is a Point object and `radius` is a number.
-Include special methods `__init__` and a `__str__`, and a method called `draw` that uses `turtle` functions to draw the circle.
+Include special methods `__init__` and `__str__`, and a method called `draw` that uses `turtle` functions to draw the circle.
 
 You can use the following function, which is a version of the `circle` function we wrote in Chapter 4.
 

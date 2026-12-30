@@ -333,7 +333,7 @@ type("42")       # <class 'str'>
 **Version Control:**
 - Track changes in your code
 - Collaborate with others
-- Backup your work
+- Back up your work
 - Roll back to previous versions
 
 **GitHub:**
@@ -370,7 +370,7 @@ git pull          # Download from GitHub
 - Try to write everything at once
 - Ignore error messages
 - Use unclear names like `x` or `temp`
-- Forget to backup your work
+- Forget to back up your work
 - Give up when things don't work
 - Let frustration stop you from learning
 

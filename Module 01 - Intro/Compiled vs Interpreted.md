@@ -24,7 +24,7 @@ In an interpreted language, the source code is read and executed line by line by
 **Examples:** Python, JavaScript, Ruby, PHP
 
 **Pros:**
-- Easier to test and modify—just run the code directly
+- Easier to test and modify: just run the code directly
 - Often better for beginners because there's no compilation step
 - Portable across different systems, as long as an interpreter is available
 

@@ -107,7 +107,7 @@ print(os.getcwd())
 print(os.path.exists('photos/apr-2023'))
 ```
 
-To check whether a path refers to a file or directory, we can use `isdir`, which return `True` if a path refers to a directory.
+To check whether a path refers to a file or directory, we can use `isdir`, which returns `True` if a path refers to a directory.
 
 ```py
 import os
@@ -126,7 +126,7 @@ print(os.path.isfile('photos/notes.txt'))
 One challenge of working with paths is that they look different on different operating systems.
 On macOS and UNIX systems like Linux, the directory and file names in a path are separated by a forward slash, `/`.
 Windows uses a backward slash, `\`.
-So, if you you run these examples on Windows, you will see backward slashes in the paths, and you'll have to replace the forward slashes in the examples.
+So, if you run these examples on Windows, you will see backward slashes in the paths, and you'll have to replace the forward slashes in the examples.
 
 Or, to write code that works on both systems, you can use `os.path.join`, which joins directory and filenames into a path using a forward or backward slash, depending on which operating system you are using.
 
@@ -230,7 +230,7 @@ data = open('camel-spotting-book.txt').read()
 print(data)
 ```
 
-In an f-string, an expression in curly brace is converted to a string, so you can include lists, dictionaries, and other types.
+In an f-string, an expression in curly braces is converted to a string, so you can include lists, dictionaries, and other types.
 
 ```py
 t = [1, 2, 3]
@@ -238,7 +238,7 @@ d = {'one': 1}
 print(f'Here is a list {t} and a dictionary {d}')
 ```
 
-If a f-string contains an invalid expression, the result is an error.
+If an f-string contains an invalid expression, the result is an error.
 
 ```
 # This raises TypeError
@@ -317,7 +317,7 @@ config_readback = yaml.safe_load(reader)
 print(config_readback)
 ```
 
-The result is new dictionary that contains the same information as the original, but it is not the same dictionary.
+The result is a new dictionary that contains the same information as the original, but it is not the same dictionary.
 
 ```py
 config = {'photo_dir': 'photos', 'data_dir': 'photo_info', 'extensions': ['jpg', 'jpeg']}
@@ -746,7 +746,7 @@ print(type(data1))
 
 The result from `read` is a `bytes` object -- as the name suggests, it contains a sequence of bytes.
 
-In general the contents of an image file and not human-readable.
+In general the contents of an image file are not human-readable.
 But if we read the contents from a second file, we can use the `==` operator to compare.
 
 ```py
@@ -841,7 +841,7 @@ print(md5_digest(filename2))
 ```
 
 Now we have almost everything we need to find equivalent files.
-The last step is to search a directory and find all of the images files.
+The last step is to search a directory and find all of the image files.
 
 ## Walking directories
 
@@ -955,10 +955,10 @@ Converting a string to an object.
 A database whose contents are organized like a dictionary with keys that correspond to values.
 
 **binary mode:**
-A way of opening a file so the contents are interpreted as sequence of bytes rather than a sequence of characters.
+A way of opening a file so the contents are interpreted as a sequence of bytes rather than a sequence of characters.
 
 **hash function:**
-A function that takes and object and computes an integer, which is sometimes called a digest.
+A function that takes an object and computes an integer, which is sometimes called a digest.
 
 **digest:**
 The result of a hash function, especially when it is used to check whether two objects are the same.
@@ -985,7 +985,7 @@ Here are some questions you can ask a virtual assistant to get more information.
 
 * "When I write a Python shelf, what are the files with suffixes `dat` and `dir`?"
 
-* "Other than key-values stores, what other kinds of databases are there?"
+* "Other than key-value stores, what other kinds of databases are there?"
 
 * "When I read a file, what's the difference between binary mode and text mode?"
 

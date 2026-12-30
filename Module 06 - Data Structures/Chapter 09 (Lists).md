@@ -598,7 +598,7 @@ t = [1, 2, 3]
 t = t.remove(3)           # WRONG!
 ```
 
-`remove` modifies the list and returns `None`, so next operation you perform with `t` is likely to fail.
+`remove` modifies the list and returns `None`, so the next operation you perform with `t` is likely to fail.
 
 ```
 # This raises AttributeError
@@ -607,7 +607,7 @@ t.remove(2)
 
 This error message takes some explaining.
 An **attribute** of an object is a variable or method associated with it.
-In this case, the value of `t` is `None`, which is a `NoneType` object, which does not have a attribute named `remove`, so the result is an `AttributeError`.
+In this case, the value of `t` is `None`, which is a `NoneType` object, which does not have an attribute named `remove`, so the result is an `AttributeError`.
 
 If you see an error message like this, you should look backward through the program and see if you might have called a list method incorrectly.
 
@@ -664,7 +664,7 @@ If you get a result that uses features we haven't learned yet, you can assign th
 
 For example, before you ask a question try typing "Role: Basic Python Programming Instructor".
 After that, the responses you get should use only basic features.
-If you still see features we you haven't learned, you can follow up with "Can you write that using only basic Python features?"
+If you still see features you haven't learned, you can follow up with "Can you write that using only basic Python features?"
 
 ### Exercise
 
@@ -849,7 +849,7 @@ Write a function called `reverse_sentence` that takes as an argument a string th
 It should return a new string that contains the same words in reverse order.
 For example, if the argument is "Reverse this sentence", the result should be "Sentence this reverse".
 
-Hint: You can use the `capitalize` methods to capitalize the first word and convert the other words to lowercase.
+Hint: You can use the `capitalize` method to capitalize the first word and convert the other words to lowercase.
 
 To get you started, here's an outline of the function with doctests.
 
