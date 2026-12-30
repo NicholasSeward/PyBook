@@ -33,7 +33,7 @@
    c) To find the range of a list
    d) To sort a list
 
-5. What is the output of `range(5)`?
+5. What is the output of `list(range(5))`?
    a) `[0, 1, 2, 3, 4]`
    b) `[1, 2, 3, 4, 5]`
    c) `[0, 1, 2, 3, 4, 5]`

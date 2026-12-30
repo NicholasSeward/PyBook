@@ -102,7 +102,7 @@ Programming combines the best features of:
 **Examples of formal language rules:**
 - `print("Hello")` ≠ `Print("Hello")`
 - `2 + 3 * 4` ≠ `(2 + 3) * 4`
-- `"Hello"` ≠ `'Hello'` (but both work)
+- `"Hello"` ≠ `"hello"`
 
 ---
 

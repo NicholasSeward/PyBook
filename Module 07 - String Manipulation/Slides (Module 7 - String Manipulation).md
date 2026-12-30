@@ -254,7 +254,7 @@ print('pineapple' < 'banana')  # False
 # Convert to same case for comparison
 word1 = 'Pineapple'.lower()
 word2 = 'banana'.lower()
-print(word1 < word2)  # True
+print(word1 < word2)  # False
 ```
 
 ---
@@ -626,12 +626,10 @@ print('He said "Goodbye!"')
 # Backslash
 print("This is a backslash: \\")
 
-# Dollar sign (in f-strings)
+# Dollar and percent signs do not need a backslash
 price = 10
-print(f"The price is \\${price}")
-
-# Percent sign
-print("You got 85\\% on the test")
+print(f"The price is ${price}")
+print("You got 85% on the test")
 ```
 
 ---

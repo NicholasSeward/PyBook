@@ -50,19 +50,17 @@ He said "Goodbye!"
 # Backslash
 print("This is a backslash: \\")
 
-# Dollar sign (in f-strings)
+# Dollar and percent signs do not need a backslash
 price = 10
-print(f"The price is \\${price}")
-
-# Percent sign
-print("You got 85\\% on the test")
+print(f"The price is ${price}")
+print("You got 85% on the test")
 ```
 
 **Output:**
 ```
 This is a backslash: \
-The price is \$10
-You got 85\% on the test
+The price is $10
+You got 85% on the test
 ```
 
 ## Raw Strings

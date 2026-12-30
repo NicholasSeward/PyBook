@@ -135,7 +135,7 @@ student3["name"] = "Charlie"
 student3["grades"].append(88)
 
 print(f"Alice's grades: {student1['grades']}")   # [85, 92, 78, 95]
-print(f"Charlie's grades: {student3['grades']}") # [85, 92, 78, 88]
+print(f"Charlie's grades: {student3['grades']}") # [85, 92, 78, 95, 88]
 ```
 
 ## Key Points

@@ -80,7 +80,7 @@ print("Python " * 3)
 print(len("Computer Science"))
 ```
 
-**Question:** What is the output of `print("Python " * 3)`? (Answer with a number)
+**Question:** What is the output of `print("Python " * 3)`? (Answer with the exact text shown)
 
 ---
 

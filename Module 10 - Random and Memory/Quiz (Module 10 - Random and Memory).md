@@ -56,9 +56,9 @@
    c) To measure how long something takes
    d) To get the current time
 
-10. What is the output of `copy.deepcopy([1, [2, 3]])`?
-    a) `[1, [2, 3]]`
-    b) `[1, [2, 3]]` (but with independent nested objects)
+10. What does `copy.deepcopy([1, [2, 3]])` return?
+    a) `[1, [2, 3]]`, sharing the same inner list
+    b) `[1, [2, 3]]`, with its own separate inner list
     c) `[1, 2, 3]`
     d) Error
 

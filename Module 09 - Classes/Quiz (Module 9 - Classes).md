@@ -77,7 +77,7 @@
    d) To delete objects
 
 10. What is the output of `type(dog1)`?
-    a) `<class 'Dog'>`
+    a) `<class '__main__.Dog'>`
     b) `<class 'object'>`
     c) `<class 'instance'>`
     d) Error

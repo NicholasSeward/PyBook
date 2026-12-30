@@ -42,9 +42,9 @@ print(text[4:8])
 
 **Question 4:** How would you modify the code to print `P` then `g` then `ogramming`?
 - A) Change `text[4:8]` to `text[2:]`
-- B) Change `text[4:8]` to `text[2:11]`
+- B) Change `text[4:8]` to `text[2:9]`
 - C) Change `text[4:8]` to `text[2:10]`
-- D) Change `text[4:8]` to `text[2:12]`
+- D) Change `text[4:8]` to `text[3:]`
 
 ---
 
@@ -138,7 +138,7 @@ print(text.endswith("3"))
 
 **Question 12:** How would you modify the code to make the first line print `True`?
 - A) Change `text = "Python3"` to `text = "Python"`
-- B) Change `text.isalpha()` to `text.isalnum()`
+- B) Change `text.isalpha()` to `text.islower()`
 - C) Change `text.isalpha()` to `text.isdigit()`
 - D) Change `text = "Python3"` to `text = "3Python"`
 
@@ -284,8 +284,8 @@ print(quote)
 **Question 24:** How would you modify the code to print `C:/Users/Documents` instead?
 - A) Change `"C:\\Users\\Documents"` to `"C:/Users/Documents"`
 - B) Change `"C:\\Users\\Documents"` to `"C:\Users\Documents"`
-- C) Change `"C:\\Users\\Documents"` to `r"C:/Users/Documents"`
-- D) Change `"C:\\Users\\Documents"` to `'C:/Users/Documents'`
+- C) Change `"C:\\Users\\Documents"` to `r"C:\Users\Documents"`
+- D) Change `"C:\\Users\\Documents"` to `'C:\\Users\\Documents'`
 
 ---
 
@@ -299,7 +299,7 @@ print(quote)
 
 **Question 26:** In Code Block 8, how would you modify the regex pattern to match both `$25` and `£30` (different currency symbols)?
 - A) Change `r"\$\d+"` to `r"[$£]\d+"`
-- B) Change `r"\$\d+"` to `r"[\$£]\d+"`
+- B) Change `r"\$\d+"` to `r"[$]\d+"`
 - C) Change `r"\$\d+"` to `r"($|£)\d+"`
 - D) Change `r"\$\d+"` to `r"\$|\£\d+"`
 

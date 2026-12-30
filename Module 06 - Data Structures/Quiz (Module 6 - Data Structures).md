@@ -79,7 +79,7 @@
 |----------------|----------------|
 | A) List | 1) Ordered, immutable collection |
 | B) Tuple | 2) Ordered, mutable collection |
-| C) Dictionary | 3) Unordered, key-value pairs |
+| C) Dictionary | 3) Key-value pairs |
 | D) Set | 4) Unordered, unique elements |
 
 **Question 12:** Match each list method with its purpose.
@@ -103,7 +103,7 @@
 
 16. A `_____` is an ordered, mutable collection of items.
 
-17. A `_____` is an unordered collection of key-value pairs.
+17. A `_____` is a collection of key-value pairs.
 
 18. The `_____` method adds an item to the end of a list.
 

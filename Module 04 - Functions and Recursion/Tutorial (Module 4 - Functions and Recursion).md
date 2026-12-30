@@ -210,7 +210,7 @@ print(result2)
 
 **Question 14:** Change `calculate_area(5.0, 3.0)` to `calculate_area(4, 6)`. What is the output now?
 - A) `10.0`
-- B) `24.0`
+- B) `24`
 - C) `46.0`
 - D) `Error`
 

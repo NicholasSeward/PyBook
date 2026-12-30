@@ -139,12 +139,12 @@ process_grades_line_by_line('grades.txt')
 ```
 Processing all at once:
 All grades: [85, 92, 78, 96, 88, 91, 75, 89]
-Average: 87.5
+Average: 86.8
 
 Processing line by line:
 Processed 8 lines
 Valid grades: 8
-Average: 87.5
+Average: 86.8
 ```
 
 ## When to Use Each Method

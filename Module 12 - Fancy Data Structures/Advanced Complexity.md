@@ -62,7 +62,6 @@ This is actually quite good! It's between O(n) and O(n²):
 
 ### Real Examples
 - **Sorting**: Merge sort, quick sort, heap sort
-- **Searching**: Binary search on sorted data
 - **Divide and Conquer**: Problems that can be split in half
 
 ## Comparing Growth Rates
