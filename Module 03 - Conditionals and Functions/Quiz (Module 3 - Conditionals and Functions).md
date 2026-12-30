@@ -71,14 +71,14 @@
 
 ## Matching Questions (2 questions)
 
-**Question 11:** Match each logical operator with its result.
+**Question 11:** Match each logical operator with its result. Each result is used twice.
 
 | Expression | Result |
 |------------|--------|
 | A) `True and True` | 1) `False` |
 | B) `True and False` | 2) `True` |
-| C) `False or True` | 3) `False` |
-| D) `False or False` | 4) `True` |
+| C) `False or True` | |
+| D) `False or False` | |
 
 **Question 12:** Match each function concept with its description.
 

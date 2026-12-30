@@ -39,7 +39,7 @@ Understanding algorithm performance helps you choose the right tool for the job.
 
 **When to use**: Often the fastest in practice, used in many languages.
 
-**Real example**: Python's built-in sort, many database systems.
+**Real example**: C++'s built-in `std::sort` is usually based on quick sort.
 
 ## Search Algorithms
 

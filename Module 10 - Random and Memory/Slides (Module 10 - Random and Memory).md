@@ -261,8 +261,8 @@ print(f"b: {b}")      # [99, 2, 3]
 - **O(n²)** - Creating n×n matrix
 
 ### Memory vs Time Trade-offs
-- **Recursive functions** - use less memory but slower
-- **Iterative functions** - use more memory but faster
+- **Recursive functions** - use more memory (one stack frame per call), but can be simpler to write
+- **Iterative functions** - use less memory and are often faster
 - **Choose based on** your needs
 
 ---

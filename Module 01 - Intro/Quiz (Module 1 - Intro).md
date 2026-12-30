@@ -12,7 +12,7 @@
    a) `'Hello'`
    b) `"World"`
    c) `'It's a test'`
-   d) `'Hello'`
+   d) `"It's a test"`
 
 3. What is the output of `84 // 2`?
    a) 42.0

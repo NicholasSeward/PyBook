@@ -29,11 +29,15 @@ PEP 8 is Python's official style guide that defines coding conventions for reada
 ```python
 # Good - lowercase with underscores (snake_case)
 user_name = "John"
-calculate_average = lambda x: sum(x) / len(x)
+
+def calculate_average(numbers):
+    return sum(numbers) / len(numbers)
 
 # Bad - camelCase or PascalCase/TitleCase
 userName = "John"
-calculateAverage = lambda x: sum(x) / len(x)
+
+def calculateAverage(numbers):
+    return sum(numbers) / len(numbers)
 ```
 
 #### Constants
@@ -134,7 +138,7 @@ import os, sys
 
 #### Spacing
 ```python
-# Good - two blank lines before class, one before function
+# Good - two blank lines around top-level classes and functions, one between methods
 class MyClass:
     def method1(self):
         pass

@@ -18,7 +18,7 @@ for i in range(3, 8, 2):
 **Question 2:** How would you modify the code to print `2 4 6 8`?
 - A) `range(2, 9, 2)`
 - B) `range(2, 8, 2)`
-- C) `range(2, 10, 2)`
+- C) `range(2, 11, 2)`
 - D) `range(1, 9, 2)`
 
 ---
@@ -63,11 +63,11 @@ while x > 0:
 - C) `7 4 1 0`
 - D) `7 4 1 -2 -5`
 
-**Question 6:** How would you modify the code to print `9 6 3 0`?
-- A) Change condition to `while x >= 0:` and `x -= 3`
-- B) Change condition to `while x > 0:` and `x -= 3`
-- C) Change condition to `while x >= 0:` and `x -= 3`
-- D) Change condition to `while x > 0:` and `x -= 3`
+**Question 6:** Change `x = 10` to `x = 12`. Which loop condition prints `9 6 3 0`?
+- A) `while x >= 0:`
+- B) `while x > 0:`
+- C) `while x > 3:`
+- D) `while x >= -3:`
 
 ---
 
@@ -110,7 +110,7 @@ print(total)
 
 **Question 9:** What does this code print?
 - A) `15`
-- B) `25`
+- B) `21`
 - C) `35`
 - D) `45`
 
@@ -144,7 +144,7 @@ for i in range(len(word)):
 - A) Change condition to `if i % 2 == 1:`
 - B) Change condition to `if i % 2 != 0:`
 - C) Swap the print statements
-- D) Change condition to `if i % 2 == 0:` and swap the print statements
+- D) All of the above
 
 ---
 
@@ -194,12 +194,12 @@ for i in range(1, 10):
 ```
 
 **Question 15:** What does this code print?
-- A) `1 Two 3 Two 5 Both 7 Two 9`
-- B) `1 Two 3 Two 5 Two 7 Two 9`
+- A) `1 Two Three Two 5 Both 7 Two Three`
+- B) `1 Two Three Two 5 Two 7 Two Three`
 - C) `1 Two 3 Two 5 Both 7 Two 9`
 - D) `1 Two 3 Two 5 Two 7 Two 9`
 
-**Question 16:** How would you modify the code to print `1 Two 3 Two 5 Two 7 Two 9`?
+**Question 16:** How would you modify the code to print `1 Two 3 Two 5 Both 7 Two 9`?
 - A) Remove the `elif i % 2 == 0:` condition
 - B) Change `and` to `or` in the first condition
 - C) Remove the `elif i % 3 == 0:` condition

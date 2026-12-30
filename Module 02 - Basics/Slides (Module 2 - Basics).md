@@ -301,7 +301,7 @@ x = 5     # Initial position     # GOOD: Explains purpose
 - Program won't run at all
 ```python
 x = 5    # Correct
-x = 5    # SyntaxError: invalid syntax
+5 = x    # SyntaxError: cannot assign to literal
 ```
 
 **2. Runtime Errors:**

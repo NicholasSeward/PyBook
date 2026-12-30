@@ -127,7 +127,7 @@ print(f"Highest: {highest_grade}")
 Total students: 8
 Passing: 8
 Excellent: 3
-Average: 87.5
+Average: 86.8
 Highest: 96
 ```
 

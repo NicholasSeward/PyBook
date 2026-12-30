@@ -104,7 +104,7 @@ By the end of this module, you will be able to:
 - **How it works**: Pick a "pivot" element, partition around it, repeat
 - **Performance**: Usually very fast, worst case rare with good pivot choice
 - **When to use**: Often the fastest in practice, used in many languages
-- **Real example**: Python's built-in sort, many database systems
+- **Real example**: C++'s built-in `std::sort` is usually based on quick sort
 
 ### Key Takeaway
 **Always use built-in sorts** - they're O(n × log n) and highly optimized!
@@ -346,7 +346,7 @@ root.left.left = TreeNode(1)  # Branching structure
 - **What is n × log n?** Actually quite good! Between O(n) and O(n²)
 - **Examples**: 100 items = 664 operations, 1M items = 19.9M operations
 - **Why this is good**: Much better than O(n²), close to linear time
-- **Real examples**: Merge sort, quick sort, heap sort, binary search
+- **Real examples**: Merge sort, quick sort, heap sort
 
 ---
 

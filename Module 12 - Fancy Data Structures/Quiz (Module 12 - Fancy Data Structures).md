@@ -45,7 +45,7 @@
    d) Better for sorting
 
 8. What is a binary search tree?
-   a) A tree where each node has at most two children
+   a) A tree where each node has at most two children, with smaller values on the left and larger values on the right
    b) A tree where each node has exactly two children
    c) A tree where each node has at least two children
    d) A tree where each node has no children

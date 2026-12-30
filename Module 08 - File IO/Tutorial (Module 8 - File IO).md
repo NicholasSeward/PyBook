@@ -43,7 +43,7 @@ Line 2
 Line 3
 ```
 
-**Question 3:** What does this code print (the file contains `"Line 1\nLine 2\nLine 3"`)?
+**Question 3:** What does this code print (the file contains `"Line 1\nLine 2\nLine 3\n"`)?
 - A) `3`
 - B) `21`
 - C) `24`
@@ -221,11 +221,11 @@ Blue
 - C) `Green` then `2`
 - D) `Red` then `2`
 
-**Question 16:** How would you modify the code to print all lines in reverse order?
+**Question 16:** How would you modify the code to print each color on its own line, in reverse order?
 - A) Change `lines[1].strip()` to `lines[::-1]`
 - B) Use `for line in reversed(lines): print(line.strip())`
 - C) Change `readlines()` to `readlines()[::-1]`
-- D) Use `lines.reverse()` then print each line
+- D) Use `lines.pop()` then print each line
 
 ---
 

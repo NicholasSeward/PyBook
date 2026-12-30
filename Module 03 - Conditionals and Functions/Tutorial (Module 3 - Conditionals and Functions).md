@@ -77,12 +77,15 @@ print(not (x > 10))      # True
 ```python
 global_var = "I'm global"
 
+def show_global():
+    print(global_var)  # Can access global
+
 def my_function():
     local_var = "I'm local"
-    print(global_var)  # Can access global
-    global_var="test"
-    print(global_var) 
+    global_var = "test"  # Creates a new local variable
+    print(global_var)
 
+show_global()
 my_function()
 # print(local_var)  # Error: local_var not accessible here
 ```
@@ -93,13 +96,13 @@ my_function()
 - C) `ValueError`
 - D) `SyntaxError`
 
-**Question 8:** Multiple Choice: After calling the function, what is the value of `global_var`?
+**Question 8:** Multiple Choice: After calling `my_function()`, what is the value of `global_var`?
 - A) `"I'm global"`
 - B) `"test"`
 - C) `None`
 - D) Error
 
-**Question 9:** Multiple Choice: If you add `global global_var` to the first line of the function, what is the value of `global_var` after calling the function?
+**Question 9:** Multiple Choice: If you add `global global_var` as the first line of `my_function()`, what is the value of `global_var` after calling it?
 - A) `"I'm global"`
 - B) `"test"`
 - C) `None`

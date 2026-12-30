@@ -128,7 +128,7 @@ def analyze_text(text: str) -> dict:
     return {
         "characters": len(text),
         "words": len(words),
-        "average_word_length": len(text) / len(words) if words else 0
+        "average_word_length": len("".join(words)) / len(words) if words else 0
     }
 ```
 

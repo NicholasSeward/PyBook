@@ -28,7 +28,7 @@ print(my_dog.age)
 - A) The code runs normally
 - B) You get a syntax error
 - C) The output changes
-- D) Nothing changes
+- D) You get a `NameError`
 
 ---
 
@@ -186,9 +186,9 @@ print(f"P1 is now at ({p1.x}, {p1.y})")
 - C) `25.0` then `P1 is now at (3, 4)`
 - D) Error
 
-**Question 10:** Create a third point `p3 = Point(0, 0)`, then call `print(p1.distance_to(p3))` after moving p1 twice with `p1.move(1, 1)`. What is the distance?
+**Question 10:** Create a third point `p3 = Point(0, 0)`. Call `p1.move(1, 1)` one more time, then `print(p1.distance_to(p3))`. What is the distance?
 - A) `0.0`
-- B) `2.0` (approximately)
+- B) `2.83` (approximately)
 - C) `4.0` (approximately)
 - D) Error
 
@@ -452,7 +452,7 @@ print(f"After interest: Bob has ${savings.get_balance()}")
 - C) `Bank Account` then `Savings Account` then two zeros
 - D) Error
 
-**Question 20:** Remove the `super().__init__(owner, balance)` line from `SavingsAccount` and run the code. What happens when you try to create a savings account?
+**Question 20:** Remove the `super().__init__(owner, balance)` line from `SavingsAccount` and run the code. What happens?
 - A) Error because owner and balance aren't set
 - B) Works fine, variables are set automatically
 - C) Account is created but owner is None

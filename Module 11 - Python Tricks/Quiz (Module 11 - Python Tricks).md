@@ -32,7 +32,7 @@
    c) A way to define functions
    d) A way to import modules
 
-6. What is the output of `x = 5 if True else 10`?
+6. What is the value of `x` after `x = 5 if True else 10`?
    a) `5`
    b) `10`
    c) `True`

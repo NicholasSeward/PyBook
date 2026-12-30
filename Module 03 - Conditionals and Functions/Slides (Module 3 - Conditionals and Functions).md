@@ -339,7 +339,7 @@ def countdown(n):
 **Print String n Times**
 ```python
 def print_n_times(string, n):
-    if n > 0:                    # Base case
+    if n > 0:  # Recursive case (base case: n is 0, so do nothing)
         print(string)
         print_n_times(string, n-1)  # Recursive call
 ```
@@ -375,7 +375,7 @@ countdown: n=0  # Base case
 
 ## Content: Truthy and Falsy Values
 
-**Falsy Values (6 total):**
+**Common Falsy Values:**
 ```python
 False
 None

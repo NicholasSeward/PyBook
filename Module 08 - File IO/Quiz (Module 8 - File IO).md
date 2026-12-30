@@ -26,14 +26,14 @@
    c) To make files write-only
    d) To encrypt files
 
-5. What is the output of the following code?
+5. What is printed on the screen when this code runs?
    ```python
    with open('test.txt', 'w') as f:
        f.write('Hello')
    ```
    a) Nothing is printed
    b) 'Hello' is printed
-   c) The file is created with 'Hello' in it
+   c) `test.txt` is printed
    d) Error
 
 6. What is the purpose of the `strip()` method when reading files?

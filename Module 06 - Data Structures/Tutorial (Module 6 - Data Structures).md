@@ -67,8 +67,8 @@ print(result)
 **Question 6:** How would you modify the code to print `[9, 7, 5, 3]` (reverse order, every other element)?
 - A) `data[8:0:-2]`
 - B) `data[9:1:-2]`
-- C) `data[-2:-9:-2]`
-- D) `data[8:1:-2]`
+- C) `data[-1:-9:-2]`
+- D) `data[8:3:-2]`
 
 ---
 
@@ -94,8 +94,8 @@ print(f"Popped: {popped}, Stack: {stack}")
 **Question 8:** How would you modify the code to implement a queue (FIFO) instead of a stack?
 - A) Use `stack.pop(0)` instead of `stack.pop()`
 - B) Use `stack.remove(0)` instead of `stack.pop()`
-- C) Use `stack.pop()` with `stack.insert(0, item)` for adding
-- D) Use `stack.pop(0)` and keep `stack.append()`
+- C) Use `stack.pop(-1)` instead of `stack.pop()`
+- D) Use `stack.insert(0, item)` for adding and `stack.pop(0)` for removing
 
 ---
 
@@ -189,7 +189,7 @@ for item, quantity in inventory.items():
 - A) `apples: 10` then `oranges: 8`
 - B) `apples: 10` then `bananas: 5` then `oranges: 8`
 - C) `oranges: 8`
-- D) `apples: 10` then `oranges: 8`
+- D) `bananas: 5`
 
 **Question 16:** How would you modify the code to print items with quantity less than or equal to 6?
 - A) Change condition to `if quantity <= 6:`

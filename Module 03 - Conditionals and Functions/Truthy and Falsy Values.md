@@ -10,7 +10,7 @@ In Python, every value can be treated as either "truthy" or "falsy" in boolean c
 
 ## Falsy Values in Python
 
-Python has exactly **6 falsy values**:
+These are the common **falsy values** in Python:
 
 ```python
 # All of these are considered False
@@ -249,4 +249,4 @@ Understanding truthy and falsy values makes your Python code:
 - **More efficient**: Avoids unnecessary comparisons
 - **More maintainable**: Less code to write and debug
 
-Remember: Python has exactly 6 falsy values, and everything else is truthy. Use this knowledge to write cleaner, more expressive code!
+Remember: the values listed above are falsy, and almost everything else is truthy. Use this knowledge to write cleaner, more expressive code!
